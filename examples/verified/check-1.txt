@@ -1,0 +1,31 @@
+{
+  "before": {
+    "Fig": [
+      [
+        2,
+        10
+      ]
+    ]
+  },
+  "after": {
+    "Fig": [
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        10
+      ]
+    ]
+  },
+  "pinned_historical": {
+    "Fig": [
+      [
+        2,
+        10
+      ]
+    ]
+  },
+  "checks": "passed"
+}

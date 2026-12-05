@@ -1,0 +1,14 @@
+test_budget_selector_against_exhaustive (test_correctness.Correctness.test_budget_selector_against_exhaustive) ... ok
+test_cycle_in_history_union_and_transaction_rollback (test_correctness.Correctness.test_cycle_in_history_union_and_transaction_rollback) ... ok
+test_incremental_rederivation (test_correctness.Correctness.test_incremental_rederivation) ... ok
+test_intervals (test_correctness.Correctness.test_intervals) ... ok
+test_multiple_assertions_preserve_support (test_correctness.Correctness.test_multiple_assertions_preserve_support) ... ok
+test_out_of_order_publish_and_scope_fallback (test_correctness.Correctness.test_out_of_order_publish_and_scope_fallback) ... ok
+test_output_filter_does_not_prune_intermediate (test_correctness.Correctness.test_output_filter_does_not_prune_intermediate) ... ok
+test_randomized_cell_oracle (test_correctness.Correctness.test_randomized_cell_oracle) ... ok
+test_worked_correction_and_pin (test_correctness.Correctness.test_worked_correction_and_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.196s
+
+OK

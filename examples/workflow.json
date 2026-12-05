@@ -1,0 +1,67 @@
+{
+  "nodes": {
+    "Cal": "calibration",
+    "Run1": "execution",
+    "Run2": "execution",
+    "Fig": "analysis"
+  },
+  "assertions": [
+    {
+      "id": "c1",
+      "u": "Cal",
+      "v": "Run1",
+      "valid": [
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "c2",
+      "u": "Cal",
+      "v": "Run2",
+      "valid": [
+        [
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "a7",
+      "u": "Run1",
+      "v": "Fig",
+      "valid": [
+        [
+          2,
+          8
+        ]
+      ],
+      "end": 1
+    },
+    {
+      "id": "a7-new",
+      "u": "Run1",
+      "v": "Fig",
+      "valid": [
+        [
+          2,
+          4
+        ]
+      ],
+      "start": 1
+    },
+    {
+      "id": "a8",
+      "u": "Run2",
+      "v": "Fig",
+      "valid": [
+        [
+          5,
+          10
+        ]
+      ]
+    }
+  ]
+}
